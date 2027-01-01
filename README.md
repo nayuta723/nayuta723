@@ -97,7 +97,7 @@ Internal awards at CIU, CyberAgent (40+ members).
 
 ## Certifications
 
-- TBD
+- **2025/09 |** Google Cloud Certified – Professional Cloud Architect
 
 ## Stats
 
