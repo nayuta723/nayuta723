@@ -82,7 +82,12 @@ Project Lightning Talk, representing youki.
 
 ### Personal Blog
 
-- TBD
+Featured articles:
+
+- Why nslookup Crashes in Pods on Ubuntu 26.04: How AppArmor Works and Denials Caused by Stacking (in Japanese): https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal
+- How kube-apiserver Starts Its Server (in Japanese): https://qiita.com/nayuta723/items/53f1fdfe8ce356f8d517
+
+All articles: [Zenn](https://zenn.dev/yuta7) / [Qiita](https://qiita.com/nayuta723)
 
 ## Personal Projects
 
